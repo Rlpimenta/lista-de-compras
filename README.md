@@ -1,4 +1,4 @@
-# Lista de compras
+# Gestão doméstica
 
 Aplicação web responsiva para gerir compras domésticas, criada em HTML, CSS e JavaScript.
 
@@ -24,3 +24,13 @@ A aplicação funciona sem servidor nem dependências externas. As alterações 
 - `script.js` — dados iniciais e lógica da aplicação.
 
 Para transferir alterações de um navegador para outro, usa a exportação e importação JSON.
+
+## Despesas e resumo
+
+- Registo de despesas e receitas por mês, com valor, categoria, responsável, vencimento, estado e recorrência.
+- Orçamento mensal e gráficos de evolução dos últimos 12 meses e de categorias, com filtro de despesas pagas ou registadas.
+- Cópia manual de recorrentes do mês anterior e transferência do total do talão para a categoria Supermercado.
+- Categorias personalizáveis com ícones e cores; backup JSON financeiro separado do backup da lista de compras.
+- Os dados financeiros começam vazios, são armazenados apenas no navegador e não são sincronizados. Não publiques ficheiros de backup no repositório público.
+
+Ficheiros adicionais: `despesas.html`, `despesas.css` e `despesas.js`.
